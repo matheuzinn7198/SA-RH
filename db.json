@@ -1,0 +1,52 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "Admin",
+      "email": "admin@rh.com",
+      "senha": "123",
+      "tipo": "admin"
+    },
+    {
+      "id": "c1d1",
+      "nome": "Florentino Perez",
+      "senha": "1234",
+      "tipo": "usuario"
+    }
+  ],
+  "curriculos": [
+    {
+      "id": "5741",
+      "formacao": "Desenvolvedor Frontend",
+      "experiencia": "Full Stack",
+      "habilidades": "Full Stack, já falei kkkk",
+      "usuarioId": "c1d1"
+    }
+  ],
+  "vagas": [
+    {
+      "id": "1",
+      "titulo": "Desenvolvedor Frontend",
+      "descricao": "Trabalhar com React e CSS.",
+      "requisitos": "Experiência de 2 anos.",
+      "salario": "5000",
+      "localidade": "Remoto"
+    },
+    {
+      "id": "6b66",
+      "titulo": "carpinteiro",
+      "descricao": "eu nao sei",
+      "requisitos": "",
+      "salario": "1200",
+      "localidade": ""
+    },
+    {
+      "id": "9084",
+      "titulo": "Personal",
+      "descricao": "duvidoso",
+      "requisitos": "",
+      "salario": "1",
+      "localidade": ""
+    }
+  ]
+}
